@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+
+:root {
+--app-grad-light: radial-gradient(1200px 600px at 10% -10%, #7dd3fc 0%, transparent 60%),
+radial-gradient(1000px 600px at 110% 10%, #d8b4fe 0%, transparent 60%),
+#f6f8fc;
+}
+.app-surface { background: var(--app-grad-light); }
+.dark .app-surface {
+background: radial-gradient(1200px 600px at 10% -10%, #0ea5e9 0%, transparent 60%),
+radial-gradient(1000px 600px at 110% 10%, #9333ea 0%, transparent 60%),
+#0b1220;
+}
